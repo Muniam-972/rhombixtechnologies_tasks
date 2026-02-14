@@ -1,0 +1,3 @@
+[submodule "Library-Management-System"]
+	path = Library-Management-System
+	url = https://github.com/Muniam-972/Library-Management-System.git
